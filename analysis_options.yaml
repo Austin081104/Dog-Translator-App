@@ -1,0 +1,18 @@
+# This file configures the analyzer, which statically analyzes Dart code to
+# check for errors, warnings, and lints.
+
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # 🧠 Add const automatically where possible
+    - prefer_const_constructors
+    - prefer_const_constructors_in_immutables
+    - prefer_const_declarations
+    - prefer_const_literals_to_create_immutables
+
+    # 💅 (Optional) Clean code style improvements
+    - avoid_print
+    - prefer_single_quotes
+    - use_key_in_widget_constructors
+    - always_use_package_imports
